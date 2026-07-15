@@ -1,0 +1,22 @@
+.env
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment
+.env
+
+# Build
+dist/
+build/
+
+# Vite
+.vite/
+
+# Logs
+*.log
